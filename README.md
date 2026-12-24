@@ -7,7 +7,7 @@
 <h1 align="center">👋 Salut, je suis Patrick</h1>
 <!-- Intro -->
 <p style="margin: 15px;" align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?duration=3000&color=0E75B6&center=true&vCenter=true&lines=D%C3%A9veloppeur+Full+Stack+Senior;Conception+UI%2FUX+%26+Automatisation;Des+solutions+utiles+%26+modernes;De+l%27id%C3%A9e+%C3%A0+la+production">
+    <img src="https://readme-typing-svg.herokuapp.com?duration=3000&color=0E75B6&center=true&vCenter=true&lines=D%C3%A9veloppeur+Full+Stack;Conception+UI%2FUX+%26+Automatisation;Des+solutions+utiles+%26+modernes;De+l%27id%C3%A9e+%C3%A0+la+production">
 </p>
 
 <p align="center">
